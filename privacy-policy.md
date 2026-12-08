@@ -1,7 +1,5 @@
 # Privacy Policy
 
-**CarTV Video — Your media. Your devices. Your data.**
-
 **Effective Date:** December 8, 2026
 **App:** CarTV Video
 **Contact:** [cmtiger2018@gmail.com](mailto:cmtiger2018@gmail.com)
